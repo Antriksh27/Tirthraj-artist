@@ -8,16 +8,16 @@ export default function WorksIndex() {
   const seriesList = getAllSeries();
 
   return (
-    <div className="py-24 md:py-32">
+    <div className="py-16 md:py-32">
       <Container>
-        <header className="mb-24 md:mb-32">
-          <h1 className="font-serif text-4xl md:text-5xl lg:text-7xl text-foreground mb-6">Works</h1>
+        <header className="mb-16 md:mb-32">
+          <h1 className="font-serif text-3xl md:text-5xl lg:text-7xl text-foreground mb-6">Works</h1>
           <p className="text-ink-muted text-base md:text-lg max-w-xl leading-relaxed">
             Organized by body of work. Each series maps an inherited lineage through specific symbols and color fields.
           </p>
         </header>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-x-12 gap-y-32 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-x-12 gap-y-16 md:gap-y-32 items-start">
           {seriesList.map((series, index) => {
             // Create an asymmetric editorial grid:
             // Even indexes span 7 columns. Odd indexes span 5 columns and are pushed down and to the right.

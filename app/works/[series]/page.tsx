@@ -36,11 +36,11 @@ export default async function SeriesPage({ params }: { params: Promise<{ series:
       {/* Subtle Ambient Background Tint */}
       {tintClass && <AmbientTint colorClass={tintClass} />}
 
-      <div className="py-24 md:py-32">
+      <div className="py-16 md:py-32">
         <Container>
           {/* 1. Series Header */}
-          <header className="mb-24 md:mb-32 max-w-4xl mx-auto text-center">
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-7xl text-foreground mb-8">
+          <header className="mb-16 md:mb-32 max-w-4xl mx-auto text-center">
+            <h1 className="font-serif text-3xl md:text-5xl lg:text-7xl text-foreground mb-8">
               {seriesData.title}
             </h1>
             <p className="text-ink-muted text-base md:text-lg leading-relaxed md:leading-loose">
@@ -50,7 +50,7 @@ export default async function SeriesPage({ params }: { params: Promise<{ series:
 
           {/* 2. Grid of Artworks */}
           {artworks.length > 0 ? (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-24">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16 md:gap-y-24">
               {artworks.map((artwork) => (
                 <Link key={artwork.slug} href={`/works/${seriesData.slug}/${artwork.slug}`} className="group block">
                   <div className="mb-6">

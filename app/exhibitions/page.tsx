@@ -8,12 +8,12 @@ export default function ExhibitionsPage() {
   const primaryRep = representation[0];
 
   return (
-    <div className="py-24 md:py-32">
+    <div className="py-16 md:py-32">
       <Container>
         <div className="max-w-4xl mx-auto">
           {/* Header & Representation Credit */}
-          <header className="mb-24">
-            <h1 className="font-serif text-5xl md:text-7xl text-foreground mb-8">
+          <header className="mb-16 md:mb-24">
+            <h1 className="font-serif text-4xl md:text-5xl lg:text-7xl text-foreground mb-6 md:mb-8">
               Exhibitions
             </h1>
             {primaryRep && (
@@ -32,7 +32,7 @@ export default function ExhibitionsPage() {
           </header>
 
           {/* Chronological List (Timeline Layout) */}
-          <div className="space-y-24 border-t border-border-hairline pt-16">
+          <div className="space-y-16 md:space-y-24 border-t border-border-hairline pt-12 md:pt-16">
             {exhibitions.map((exh) => (
               <ScrollReveal key={exh.slug}>
                 <article className="flex flex-col md:flex-row gap-6 md:gap-16 items-start">

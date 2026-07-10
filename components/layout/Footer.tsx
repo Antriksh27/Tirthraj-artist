@@ -5,9 +5,9 @@ import { representation } from '@/lib/data/representation';
 
 export function Footer() {
   return (
-    <footer className="border-t border-border-hairline mt-32 py-16">
+    <footer className="border-t border-border-hairline mt-16 md:mt-32 py-12 md:py-16">
       <Container>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
           {/* Contact */}
           <div>
             <h3 className="font-serif text-lg mb-4 text-foreground">Inquiries</h3>

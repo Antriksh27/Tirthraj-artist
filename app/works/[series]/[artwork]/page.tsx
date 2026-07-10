@@ -24,7 +24,7 @@ export default async function ArtworkPage({ params }: { params: Promise<{ series
   const primaryImage = artwork.images[0];
 
   return (
-    <div className="py-12 md:py-24">
+    <div className="py-8 md:py-24">
       <Container fullBleed className="md:px-12 lg:px-24 mb-16">
         {/* High-res pan/zoom viewer */}
         {primaryImage && (
@@ -35,11 +35,11 @@ export default async function ArtworkPage({ params }: { params: Promise<{ series
       </Container>
 
       <Container>
-        <div className="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16">
+        <div className="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
           {/* Metadata Section */}
           <div className="flex flex-col space-y-8">
             <div>
-              <h1 className="font-serif text-4xl text-foreground mb-4">{artwork.title}</h1>
+              <h1 className="font-serif text-3xl md:text-4xl text-foreground mb-4">{artwork.title}</h1>
               <div className="text-ink-muted text-sm space-y-1 font-sans">
                 <p>{artwork.medium}</p>
                 <p>{artwork.dimensions}</p>
@@ -75,7 +75,7 @@ export default async function ArtworkPage({ params }: { params: Promise<{ series
             {artwork.series && (
               <Link 
                 href={`/works/${artwork.series.slug}`}
-                className="text-sm tracking-widest uppercase text-ink-muted hover:text-foreground transition-colors mb-12 flex items-center gap-2"
+                className="text-sm tracking-widest uppercase text-ink-muted hover:text-foreground transition-colors mb-8 md:mb-12 flex items-center gap-2"
               >
                 &larr; Back to {artwork.series.title}
               </Link>

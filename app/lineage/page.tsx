@@ -10,15 +10,15 @@ export default function LineagePage() {
     .filter(p => p.trim() !== '');
 
   return (
-    <div className="py-24 md:py-32">
+    <div className="py-16 md:py-32">
       <Container>
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 md:gap-16 lg:gap-24 items-start">
           
           {/* 1. Thoughtfully Placed Portrait Column */}
           {/* Sticky positioning allows the portrait to float beside the long-form reading content */}
           <div className="lg:col-span-5 lg:sticky lg:top-32">
             {siteSettings.artistPortrait ? (
-              <div className="relative aspect-[3/4] w-full overflow-hidden bg-ink-muted/10 group">
+              <div className="relative aspect-square md:aspect-[3/4] w-full overflow-hidden bg-ink-muted/10 group">
                 <Image 
                   src={siteSettings.artistPortrait} 
                   alt="Tirthraj Sinh Zala" 
@@ -30,7 +30,7 @@ export default function LineagePage() {
               </div>
             ) : (
               // Clean typographic placeholder if no image exists—no fake "artist in studio" stock imagery
-              <div className="relative aspect-[3/4] w-full bg-ink-muted/5 flex flex-col justify-end p-8 border-l-4 border-border-hairline">
+              <div className="relative aspect-square md:aspect-[3/4] w-full bg-ink-muted/5 flex flex-col justify-end p-8 border-l-4 border-border-hairline">
                 <span className="font-sans text-xs tracking-widest uppercase text-ink-muted">
                   [ Portrait Placement ]
                 </span>
@@ -43,7 +43,7 @@ export default function LineagePage() {
 
           {/* 2. Editorial Reading Content */}
           <div className="lg:col-span-7 lg:pt-12">
-            <h1 className="font-serif text-5xl md:text-7xl text-foreground mb-16">
+            <h1 className="font-serif text-4xl md:text-5xl lg:text-7xl text-foreground mb-8 md:mb-16">
               Lineage
             </h1>
             
@@ -53,7 +53,7 @@ export default function LineagePage() {
                 <>
                   <ScrollReveal>
                     {/* Extracting a pull-quote using the serif font */}
-                    <blockquote className="font-serif text-3xl md:text-4xl text-foreground leading-snug my-16 border-l-4 border-foreground pl-8 opacity-90">
+                    <blockquote className="font-serif text-2xl md:text-3xl lg:text-4xl text-foreground leading-snug my-12 md:my-16 border-l-4 border-foreground pl-6 md:pl-8 opacity-90">
                       &quot;{statementParagraphs[0].split('.')[0]}.&quot;
                     </blockquote>
                   </ScrollReveal>

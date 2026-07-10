@@ -15,7 +15,7 @@ export default function Home() {
   const primaryRep = representation[0];
 
   return (
-    <div className="flex flex-col space-y-32 mb-32">
+    <div className="flex flex-col space-y-16 md:space-y-32 mb-16 md:mb-32">
       {/* 1. Hero Section */}
       <section className="relative w-full h-[calc(100vh-6rem)] min-h-[600px] flex items-end pb-24">
         {heroSeries && (
@@ -33,7 +33,7 @@ export default function Home() {
         <Container className="relative z-10" fullBleed={false}>
           <div className="max-w-4xl">
             <HeroReveal>
-              <h1 className="font-serif text-4xl md:text-5xl lg:text-7xl text-background leading-tight">
+              <h1 className="font-serif text-3xl md:text-5xl lg:text-7xl text-background leading-tight">
                 {/* AWAITING REAL COPY FROM CLIENT — do not ship placeholder tagline */}
                 {/* Using a confirmed artist quote from the PRD as the temporary positioning copy */}
                 &quot;Inspiration is out there, all you have to do is look.&quot;
